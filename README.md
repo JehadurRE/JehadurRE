@@ -42,11 +42,11 @@ TypeScript · JavaScript · Python · Dart / Flutter · Kotlin · React · Next.
 ### Latest writing
 
 <!-- BLOG-POST-LIST:START -->
+- [Bengali in a Flutter PDF needs HarfBuzz, not just a Unicode font](https://dev.to/jehadurre/bengali-in-a-flutter-pdf-needs-harfbuzz-not-just-a-unicode-font-5b6k)
 - [Markdown in VS Code to a styled Google Doc, in one shortcut](https://dev.to/jehadurre/markdown-in-vs-code-to-a-styled-google-doc-in-one-shortcut-44pm)
 - [PopScope still fails on GoRouter root routes — a MethodChannel workaround](https://dev.to/jehadurre/popscope-still-fails-on-gorouter-root-routes-a-methodchannel-workaround-3kb0)
 - [RightClick Unchained is on the Chrome Web Store](https://dev.to/jehadurre/rightclick-unchained-is-on-the-chrome-web-store-55dg)
 - [Two tiny gists for Bijoy Unicode in TypeScript](https://dev.to/jehadurre/two-tiny-gists-for-bijoy-unicode-in-typescript-4aio)
-- [English in Calibri survived: why a Bijoy converter has to check the font first](https://dev.to/jehadurre/english-in-calibri-survived-why-a-bijoy-converter-has-to-check-the-font-first-4ec4)
 <!-- BLOG-POST-LIST:END -->
 
 [More on dev.to →](https://dev.to/jehadurre)
