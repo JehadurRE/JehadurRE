@@ -57,16 +57,16 @@ TypeScript · JavaScript · Python · Dart / Flutter · Kotlin · React · Next.
   <summary>Recent GitHub activity</summary>
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#1](undefined) in [JehadurRE/bengali_pdf](https://github.com/JehadurRE/bengali_pdf)
-2. ❌ Merged PR [#1](undefined) in [JehadurRE/go_router_back_handler](https://github.com/JehadurRE/go_router_back_handler)
-3. 💪 Opened PR [#1](undefined) in [JehadurRE/go_router_back_handler](https://github.com/JehadurRE/go_router_back_handler)
-4. 🗣 Commented on [#155441](https://github.com/flutter/flutter/issues/155441#issuecomment-7253695113) in [flutter/flutter](https://github.com/flutter/flutter)
-5. 🗣 Commented on [#429](https://github.com/OpenBangla/OpenBangla-Keyboard/issues/429#issuecomment-7251328462) in [OpenBangla/OpenBangla-Keyboard](https://github.com/OpenBangla/OpenBangla-Keyboard)
-6. 💪 Opened PR [#5](undefined) in [OpenBangla/poriborton](https://github.com/OpenBangla/poriborton)
-7. 💪 Opened PR [#1](undefined) in [JehadurRE/poriborton](https://github.com/JehadurRE/poriborton)
-8. 💪 Opened PR [#127](undefined) in [me-shaon/bangla-programming-resources](https://github.com/me-shaon/bangla-programming-resources)
-9. ❌ Merged PR [#1](undefined) in [JehadurRE/syloti-nagri-bangla-translator](https://github.com/JehadurRE/syloti-nagri-bangla-translator)
-10. 💪 Opened PR [#1](undefined) in [JehadurRE/syloti-nagri-bangla-translator](https://github.com/JehadurRE/syloti-nagri-bangla-translator)
+1. 💪 Opened PR [#1088](undefined) in [fluttergems/fluttergems](https://github.com/fluttergems/fluttergems)
+2. ❌ Merged PR [#3](undefined) in [JehadurRE/bengali_pdf](https://github.com/JehadurRE/bengali_pdf)
+3. ❌ Merged PR [#1](undefined) in [JehadurRE/arb-metadata-tools](https://github.com/JehadurRE/arb-metadata-tools)
+4. 💪 Opened PR [#1](undefined) in [JehadurRE/arb-metadata-tools](https://github.com/JehadurRE/arb-metadata-tools)
+5. 💪 Opened PR [#3](undefined) in [JehadurRE/bengali_pdf](https://github.com/JehadurRE/bengali_pdf)
+6. ❌ Merged PR [#2](undefined) in [JehadurRE/bengali_pdf](https://github.com/JehadurRE/bengali_pdf)
+7. ❌ Closed PR [#2](undefined) in [JehadurRE/bengali_pdf](https://github.com/JehadurRE/bengali_pdf)
+8. ❌ Merged PR [#1](undefined) in [JehadurRE/bengali_pdf](https://github.com/JehadurRE/bengali_pdf)
+9. ❌ Reopened PR [#2](undefined) in [JehadurRE/bengali_pdf](https://github.com/JehadurRE/bengali_pdf)
+10. 💪 Opened PR [#2](undefined) in [JehadurRE/bengali_pdf](https://github.com/JehadurRE/bengali_pdf)
 <!--END_SECTION:activity-->
 
 </details>
