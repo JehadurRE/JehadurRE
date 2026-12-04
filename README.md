@@ -57,16 +57,16 @@ TypeScript · JavaScript · Python · Dart / Flutter · Kotlin · React · Next.
   <summary>Recent GitHub activity</summary>
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#1088](undefined) in [fluttergems/fluttergems](https://github.com/fluttergems/fluttergems)
-2. ❌ Merged PR [#3](undefined) in [JehadurRE/bengali_pdf](https://github.com/JehadurRE/bengali_pdf)
-3. ❌ Merged PR [#1](undefined) in [JehadurRE/arb-metadata-tools](https://github.com/JehadurRE/arb-metadata-tools)
-4. 💪 Opened PR [#1](undefined) in [JehadurRE/arb-metadata-tools](https://github.com/JehadurRE/arb-metadata-tools)
-5. 💪 Opened PR [#3](undefined) in [JehadurRE/bengali_pdf](https://github.com/JehadurRE/bengali_pdf)
-6. ❌ Merged PR [#2](undefined) in [JehadurRE/bengali_pdf](https://github.com/JehadurRE/bengali_pdf)
-7. ❌ Closed PR [#2](undefined) in [JehadurRE/bengali_pdf](https://github.com/JehadurRE/bengali_pdf)
-8. ❌ Merged PR [#1](undefined) in [JehadurRE/bengali_pdf](https://github.com/JehadurRE/bengali_pdf)
-9. ❌ Reopened PR [#2](undefined) in [JehadurRE/bengali_pdf](https://github.com/JehadurRE/bengali_pdf)
-10. 💪 Opened PR [#2](undefined) in [JehadurRE/bengali_pdf](https://github.com/JehadurRE/bengali_pdf)
+1. 🗣 Commented on [#55](https://github.com/banglakit/awesome-bangla/pull/55#issuecomment-7412028925) in [banglakit/awesome-bangla](https://github.com/banglakit/awesome-bangla)
+2. 💪 Opened PR [#1088](undefined) in [fluttergems/fluttergems](https://github.com/fluttergems/fluttergems)
+3. ❌ Merged PR [#3](undefined) in [JehadurRE/bengali_pdf](https://github.com/JehadurRE/bengali_pdf)
+4. ❌ Merged PR [#1](undefined) in [JehadurRE/arb-metadata-tools](https://github.com/JehadurRE/arb-metadata-tools)
+5. 💪 Opened PR [#1](undefined) in [JehadurRE/arb-metadata-tools](https://github.com/JehadurRE/arb-metadata-tools)
+6. 💪 Opened PR [#3](undefined) in [JehadurRE/bengali_pdf](https://github.com/JehadurRE/bengali_pdf)
+7. ❌ Merged PR [#2](undefined) in [JehadurRE/bengali_pdf](https://github.com/JehadurRE/bengali_pdf)
+8. ❌ Closed PR [#2](undefined) in [JehadurRE/bengali_pdf](https://github.com/JehadurRE/bengali_pdf)
+9. ❌ Merged PR [#1](undefined) in [JehadurRE/bengali_pdf](https://github.com/JehadurRE/bengali_pdf)
+10. ❌ Reopened PR [#2](undefined) in [JehadurRE/bengali_pdf](https://github.com/JehadurRE/bengali_pdf)
 <!--END_SECTION:activity-->
 
 </details>
