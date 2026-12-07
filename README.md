@@ -18,6 +18,7 @@ Software engineer from Bangladesh. I build tools for Bangla and other low-resour
 - **Bangla / Unicode tooling** — [Bijoy2Unicode](https://github.com/JehadurRE/Bijoy2Unicode), [bengali_pdf](https://github.com/JehadurRE/bengali_pdf) (HarfBuzz-shaped searchable Bengali PDF for Flutter, published on [pub.dev](https://pub.dev/packages/bengali_pdf)), [syloti-converter-api-express](https://github.com/JehadurRE/syloti-converter-api-express) (Bangla ↔ Syloti Nagri ↔ phonetic) · [web app](https://syloti.jehadurre.me), [bangla-normalize](https://github.com/JehadurRE/bangla-normalize) — Bangla text normalization for search (NFC, nukta, digits); [pub.dev](https://pub.dev/packages/bangla_normalize) · [npm](https://www.npmjs.com/package/bangla-normalize) · [playground](https://bangla-normalize.vercel.app).
 - **Flutter & Dart libraries** — [arb-metadata-tools](https://github.com/JehadurRE/arb-metadata-tools) (PyPI; ARB metadata for i18n), [go_router_back_handler](https://github.com/JehadurRE/go_router_back_handler) (pub.dev; back button on GoRouter v13+).
 - **Editor / desktop plugins** — [markdown-to-google-docs](https://github.com/JehadurRE/markdown-to-google-docs) (VS Code extension `md2gdocs`), [openclaw-apple-mail](https://github.com/JehadurRE/openclaw-apple-mail) (Apple Mail channel plugin for OpenClaw / Hermes).
+- **Node.js tooling** — [eslint-plugin-windows-safe](https://github.com/JehadurRE/eslint-plugin-windows-safe) (ESLint rules and a doctor CLI that catch Node code which crashes on Windows); [npm](https://www.npmjs.com/package/eslint-plugin-windows-safe) · [win-esm-doctor](https://www.npmjs.com/package/win-esm-doctor).
 - **Apps** — [smart-iptv-viewer](https://github.com/JehadurRE/smart-iptv-viewer) (React Native + Expo IPTV client), [rightclick-unchained](https://github.com/JehadurRE/rightclick-unchained) (Manifest V3 privacy-first Chrome extension), and [Lekhok](https://github.com/JehadurRE/Lekhok), an earlier Kotlin blogging app.
 - **In progress** — [OnneshaAssist](https://github.com/JehadurRE/OnneshaAssist), a live examination / LMS platform (TanStack Start). Still being packaged; see the repo README.
 
@@ -34,7 +35,7 @@ TypeScript · JavaScript · Python · Dart / Flutter · Kotlin · React · Next.
 - X: [@jehadur_rahman](https://x.com/jehadur_rahman)
 - LinkedIn: [jehadurre](https://www.linkedin.com/in/jehadurre)
 - Instagram: [emran.jehadur](https://instagram.com/emran.jehadur)
-- npm: [bijoy2unicode](https://www.npmjs.com/package/bijoy2unicode) · [bangla-normalize](https://www.npmjs.com/package/bangla-normalize) · PyPI: [arb-metadata-tools](https://pypi.org/project/arb-metadata-tools/) · [pub.dev publisher](https://pub.dev/publishers/jehadurre.me/packages)
+- npm: [bijoy2unicode](https://www.npmjs.com/package/bijoy2unicode) · [bangla-normalize](https://www.npmjs.com/package/bangla-normalize) · [eslint-plugin-windows-safe](https://www.npmjs.com/package/eslint-plugin-windows-safe) · [win-esm-doctor](https://www.npmjs.com/package/win-esm-doctor) · PyPI: [arb-metadata-tools](https://pypi.org/project/arb-metadata-tools/) · [pub.dev publisher](https://pub.dev/publishers/jehadurre.me/packages)
 - Email: emran.jehadur@gmail.com
 
 ---
