@@ -58,16 +58,16 @@ TypeScript · JavaScript · Python · Dart / Flutter · Kotlin · React · Next.
   <summary>Recent GitHub activity</summary>
 
 <!--START_SECTION:activity-->
-1. ❌ Merged PR [#1](undefined) in [JehadurRE/syloti-converter-api-express](https://github.com/JehadurRE/syloti-converter-api-express)
-2. ❌ Merged PR [#2](undefined) in [JehadurRE/syloti-nagri-bangla-translator](https://github.com/JehadurRE/syloti-nagri-bangla-translator)
-3. 💪 Opened PR [#1](undefined) in [JehadurRE/syloti-converter-api-express](https://github.com/JehadurRE/syloti-converter-api-express)
-4. 💪 Opened PR [#2](undefined) in [JehadurRE/syloti-nagri-bangla-translator](https://github.com/JehadurRE/syloti-nagri-bangla-translator)
-5. ❌ Merged PR [#6](undefined) in [JehadurRE/JehadurRE](https://github.com/JehadurRE/JehadurRE)
-6. ❌ Merged PR [#1](undefined) in [JehadurRE/eslint-plugin-windows-safe](https://github.com/JehadurRE/eslint-plugin-windows-safe)
-7. 💪 Opened PR [#1](undefined) in [JehadurRE/eslint-plugin-windows-safe](https://github.com/JehadurRE/eslint-plugin-windows-safe)
-8. 💪 Opened PR [#6](undefined) in [JehadurRE/JehadurRE](https://github.com/JehadurRE/JehadurRE)
-9. ❌ Merged PR [#5](undefined) in [JehadurRE/JehadurRE](https://github.com/JehadurRE/JehadurRE)
-10. 🗣 Commented on [#55](https://github.com/banglakit/awesome-bangla/pull/55#issuecomment-7412028925) in [banglakit/awesome-bangla](https://github.com/banglakit/awesome-bangla)
+1. ❌ Merged PR [#2](undefined) in [JehadurRE/markdown-to-google-docs](https://github.com/JehadurRE/markdown-to-google-docs)
+2. 💪 Opened PR [#2](undefined) in [JehadurRE/markdown-to-google-docs](https://github.com/JehadurRE/markdown-to-google-docs)
+3. ❌ Merged PR [#1](undefined) in [JehadurRE/syloti-converter-api-express](https://github.com/JehadurRE/syloti-converter-api-express)
+4. ❌ Merged PR [#2](undefined) in [JehadurRE/syloti-nagri-bangla-translator](https://github.com/JehadurRE/syloti-nagri-bangla-translator)
+5. 💪 Opened PR [#1](undefined) in [JehadurRE/syloti-converter-api-express](https://github.com/JehadurRE/syloti-converter-api-express)
+6. 💪 Opened PR [#2](undefined) in [JehadurRE/syloti-nagri-bangla-translator](https://github.com/JehadurRE/syloti-nagri-bangla-translator)
+7. ❌ Merged PR [#6](undefined) in [JehadurRE/JehadurRE](https://github.com/JehadurRE/JehadurRE)
+8. ❌ Merged PR [#1](undefined) in [JehadurRE/eslint-plugin-windows-safe](https://github.com/JehadurRE/eslint-plugin-windows-safe)
+9. 💪 Opened PR [#1](undefined) in [JehadurRE/eslint-plugin-windows-safe](https://github.com/JehadurRE/eslint-plugin-windows-safe)
+10. 💪 Opened PR [#6](undefined) in [JehadurRE/JehadurRE](https://github.com/JehadurRE/JehadurRE)
 <!--END_SECTION:activity-->
 
 </details>
