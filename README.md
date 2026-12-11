@@ -43,11 +43,11 @@ TypeScript · JavaScript · Python · Dart / Flutter · Kotlin · React · Next.
 ### Latest writing
 
 <!-- BLOG-POST-LIST:START -->
+- [Send me your ugliest Bijoy .docx &lpar;plus an index of my Bangla text gists&rpar;](https://dev.to/jehadurre/send-me-your-ugliest-bijoy-docx-plus-an-index-of-my-bangla-text-gists-578b)
+- [Why Bangla search fails in Orama, Lunr, MiniSearch, FlexSearch and SQLite FTS5, and how bangla-normalize 0.2.0 fixes it](https://dev.to/jehadurre/why-bangla-search-fails-in-orama-lunr-minisearch-flexsearch-and-sqlite-fts5-and-how-5e7j)
 - [How it works: linting Node.js code that runs on macOS and Linux but crashes on Windows](https://dev.to/jehadurre/how-it-works-linting-nodejs-code-that-runs-on-macos-and-linux-but-crashes-on-windows-4cj2)
 - [Two tiny Bangla Unicode helpers &lpar;and a ZWJ gotcha&rpar;](https://dev.to/jehadurre/two-tiny-bangla-unicode-helpers-and-a-zwj-gotcha-3m0j)
 - [Bengali in a Flutter PDF needs HarfBuzz, not just a Unicode font](https://dev.to/jehadurre/bengali-in-a-flutter-pdf-needs-harfbuzz-not-just-a-unicode-font-5b6k)
-- [Markdown in VS Code to a styled Google Doc, in one shortcut](https://dev.to/jehadurre/markdown-in-vs-code-to-a-styled-google-doc-in-one-shortcut-44pm)
-- [PopScope still fails on GoRouter root routes — a MethodChannel workaround](https://dev.to/jehadurre/popscope-still-fails-on-gorouter-root-routes-a-methodchannel-workaround-3kb0)
 <!-- BLOG-POST-LIST:END -->
 
 [More on dev.to →](https://dev.to/jehadurre)
