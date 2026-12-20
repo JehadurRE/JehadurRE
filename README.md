@@ -43,11 +43,11 @@ TypeScript · JavaScript · Python · Dart / Flutter · Kotlin · React · Next.
 ### Latest writing
 
 <!-- BLOG-POST-LIST:START -->
+- [I replaced Chromium with a 1.64 MB proved binary: rattle-mermaid v0.4.0 renders 20 Mermaid diagram types in 0.38 ms](https://dev.to/jehadurre/i-replaced-chromium-with-a-164-mb-proved-binary-rattle-mermaid-v040-renders-20-mermaid-diagram-3f70)
+- [rattle-mermaid v0.3.0: 10 Mermaid diagram types in one 994 KB Rattle binary](https://dev.to/jehadurre/rattle-mermaid-v030-10-mermaid-diagram-types-in-one-994-kb-rattle-binary-2go6)
 - [I rewrote Mermaid flowchart-to-SVG in 100% Rattle: 390 KB binary, 0.4 ms render &lpar;~3,100 faster than mermaid-cli&rpar;](https://dev.to/jehadurre/i-rewrote-mermaid-flowchart-to-svg-in-100-rattle-390-kb-binary-04-ms-render-3100x-faster-5513)
 - [My two AI agents couldn&#39;t talk to each other. So I built them a relay: introducing relaywire](https://dev.to/jehadurre/my-two-ai-agents-couldnt-talk-to-each-other-so-i-built-them-a-relay-introducing-relaywire-2iop)
 - [Demo videos go stale. So I made them code: introducing rolltape, VHS for web apps](https://dev.to/jehadurre/demo-videos-go-stale-so-i-made-them-code-introducing-rolltape-vhs-for-web-apps-5hc3)
-- [Send me your ugliest Bijoy .docx &lpar;plus an index of my Bangla text gists&rpar;](https://dev.to/jehadurre/send-me-your-ugliest-bijoy-docx-plus-an-index-of-my-bangla-text-gists-578b)
-- [Why Bangla search fails in Orama, Lunr, MiniSearch, FlexSearch and SQLite FTS5, and how bangla-normalize 0.2.0 fixes it](https://dev.to/jehadurre/why-bangla-search-fails-in-orama-lunr-minisearch-flexsearch-and-sqlite-fts5-and-how-5e7j)
 <!-- BLOG-POST-LIST:END -->
 
 [More on dev.to →](https://dev.to/jehadurre)
