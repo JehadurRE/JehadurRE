@@ -58,16 +58,16 @@ TypeScript · JavaScript · Python · Dart / Flutter · Kotlin · React · Next.
   <summary>Recent GitHub activity</summary>
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#1519](undefined) in [anthropics/rattle](https://github.com/anthropics/rattle)
-2. 🚀 Published release [rattle-mermaid v0.4.0 — 20 diagram types, themes, --check, --markdown](https://github.com/JehadurRE/rattle-mermaid/releases/tag/v0.4.0) in [JehadurRE/rattle-mermaid](https://github.com/JehadurRE/rattle-mermaid)
-3. 🚀 Published release [rattle-mermaid v0.3.0](https://github.com/JehadurRE/rattle-mermaid/releases/tag/v0.3.0) in [JehadurRE/rattle-mermaid](https://github.com/JehadurRE/rattle-mermaid)
-4. ❌ Merged PR [#4](undefined) in [JehadurRE/arb-metadata-tools](https://github.com/JehadurRE/arb-metadata-tools)
-5. 💪 Opened PR [#4](undefined) in [JehadurRE/arb-metadata-tools](https://github.com/JehadurRE/arb-metadata-tools)
-6. 🚀 Published release [rattle-mermaid v0.2.1](https://github.com/JehadurRE/rattle-mermaid/releases/tag/v0.2.1) in [JehadurRE/rattle-mermaid](https://github.com/JehadurRE/rattle-mermaid)
-7. 🚀 Published release [v1.2.0](https://github.com/JehadurRE/arb-metadata-tools/releases/tag/v1.2.0) in [JehadurRE/arb-metadata-tools](https://github.com/JehadurRE/arb-metadata-tools)
-8. ❌ Merged PR [#3](undefined) in [JehadurRE/arb-metadata-tools](https://github.com/JehadurRE/arb-metadata-tools)
-9. 💪 Opened PR [#3](undefined) in [JehadurRE/arb-metadata-tools](https://github.com/JehadurRE/arb-metadata-tools)
-10. ❌ Merged PR [#2](undefined) in [JehadurRE/arb-metadata-tools](https://github.com/JehadurRE/arb-metadata-tools)
+1. 🚀 Published release [v0.7.0 — 27 diagram types, upgraded Sugiyama, Bengali conjuncts, emoji & handDrawn PNG](https://github.com/JehadurRE/rattle-mermaid/releases/tag/v0.7.0) in [JehadurRE/rattle-mermaid](https://github.com/JehadurRE/rattle-mermaid)
+2. 🚀 Published release [v0.1.0 — OS Resource, Disk-I/O & Orphan-Process Supervisor CLI for Local AI Coding Agents](https://github.com/JehadurRE/agent-guard/releases/tag/v0.1.0) in [JehadurRE/agent-guard](https://github.com/JehadurRE/agent-guard)
+3. 🚀 Published release [v0.6.0 — Native Zero-Chromium PNG Export, --watch, install.sh/GHCR & 1.77 ms big221](https://github.com/JehadurRE/rattle-mermaid/releases/tag/v0.6.0) in [JehadurRE/rattle-mermaid](https://github.com/JehadurRE/rattle-mermaid)
+4. 🚀 Published release [rattle-mermaid v0.5.0](https://github.com/JehadurRE/rattle-mermaid/releases/tag/v0.5.0) in [JehadurRE/rattle-mermaid](https://github.com/JehadurRE/rattle-mermaid)
+5. 💪 Opened PR [#1519](undefined) in [anthropics/rattle](https://github.com/anthropics/rattle)
+6. 🚀 Published release [rattle-mermaid v0.4.0 — 20 diagram types, themes, --check, --markdown](https://github.com/JehadurRE/rattle-mermaid/releases/tag/v0.4.0) in [JehadurRE/rattle-mermaid](https://github.com/JehadurRE/rattle-mermaid)
+7. 🚀 Published release [rattle-mermaid v0.3.0](https://github.com/JehadurRE/rattle-mermaid/releases/tag/v0.3.0) in [JehadurRE/rattle-mermaid](https://github.com/JehadurRE/rattle-mermaid)
+8. ❌ Merged PR [#4](undefined) in [JehadurRE/arb-metadata-tools](https://github.com/JehadurRE/arb-metadata-tools)
+9. 💪 Opened PR [#4](undefined) in [JehadurRE/arb-metadata-tools](https://github.com/JehadurRE/arb-metadata-tools)
+10. 🚀 Published release [rattle-mermaid v0.2.1](https://github.com/JehadurRE/rattle-mermaid/releases/tag/v0.2.1) in [JehadurRE/rattle-mermaid](https://github.com/JehadurRE/rattle-mermaid)
 <!--END_SECTION:activity-->
 
 </details>
