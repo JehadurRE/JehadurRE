@@ -60,16 +60,16 @@ TypeScript · JavaScript · Rust · Rattle · Python · Dart / Flutter · Kotlin
   <summary>Recent GitHub activity</summary>
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [relaywire v0.1.4](https://github.com/JehadurRE/relaywire/releases/tag/v0.1.4) in [JehadurRE/relaywire](https://github.com/JehadurRE/relaywire)
-2. ❌ Merged PR [#8](undefined) in [JehadurRE/relaywire](https://github.com/JehadurRE/relaywire)
-3. 💪 Opened PR [#8](undefined) in [JehadurRE/relaywire](https://github.com/JehadurRE/relaywire)
-4. 💪 Opened PR [#1648](undefined) in [anthropics/rattle](https://github.com/anthropics/rattle)
-5. 🚀 Published release [v0.7.1 — Real Noto Sans Bengali conjunct ligatures in zero-Chromium PNG](https://github.com/JehadurRE/rattle-mermaid/releases/tag/v0.7.1) in [JehadurRE/rattle-mermaid](https://github.com/JehadurRE/rattle-mermaid)
-6. 🚀 Published release [v0.7.0 — 27 diagram types, upgraded Sugiyama, Bengali conjuncts, emoji & handDrawn PNG](https://github.com/JehadurRE/rattle-mermaid/releases/tag/v0.7.0) in [JehadurRE/rattle-mermaid](https://github.com/JehadurRE/rattle-mermaid)
-7. 🚀 Published release [v0.1.0 — OS Resource, Disk-I/O & Orphan-Process Supervisor CLI for Local AI Coding Agents](https://github.com/JehadurRE/agent-guard/releases/tag/v0.1.0) in [JehadurRE/agent-guard](https://github.com/JehadurRE/agent-guard)
-8. 🚀 Published release [v0.6.0 — Native Zero-Chromium PNG Export, --watch, install.sh/GHCR & 1.77 ms big221](https://github.com/JehadurRE/rattle-mermaid/releases/tag/v0.6.0) in [JehadurRE/rattle-mermaid](https://github.com/JehadurRE/rattle-mermaid)
-9. 🚀 Published release [rattle-mermaid v0.5.0](https://github.com/JehadurRE/rattle-mermaid/releases/tag/v0.5.0) in [JehadurRE/rattle-mermaid](https://github.com/JehadurRE/rattle-mermaid)
-10. 💪 Opened PR [#1519](undefined) in [anthropics/rattle](https://github.com/anthropics/rattle)
+1. 🚀 Published release [rattle-plantuml v0.1.0](https://github.com/JehadurRE/rattle-plantuml/releases/tag/v0.1.0) in [JehadurRE/rattle-plantuml](https://github.com/JehadurRE/rattle-plantuml)
+2. 💪 Opened PR [#371](undefined) in [mxschmitt/awesome-playwright](https://github.com/mxschmitt/awesome-playwright)
+3. 🚀 Published release [relaywire v0.1.4](https://github.com/JehadurRE/relaywire/releases/tag/v0.1.4) in [JehadurRE/relaywire](https://github.com/JehadurRE/relaywire)
+4. ❌ Merged PR [#8](undefined) in [JehadurRE/relaywire](https://github.com/JehadurRE/relaywire)
+5. 💪 Opened PR [#8](undefined) in [JehadurRE/relaywire](https://github.com/JehadurRE/relaywire)
+6. 💪 Opened PR [#1648](undefined) in [anthropics/rattle](https://github.com/anthropics/rattle)
+7. 🚀 Published release [v0.7.1 — Real Noto Sans Bengali conjunct ligatures in zero-Chromium PNG](https://github.com/JehadurRE/rattle-mermaid/releases/tag/v0.7.1) in [JehadurRE/rattle-mermaid](https://github.com/JehadurRE/rattle-mermaid)
+8. 🚀 Published release [v0.7.0 — 27 diagram types, upgraded Sugiyama, Bengali conjuncts, emoji & handDrawn PNG](https://github.com/JehadurRE/rattle-mermaid/releases/tag/v0.7.0) in [JehadurRE/rattle-mermaid](https://github.com/JehadurRE/rattle-mermaid)
+9. 🚀 Published release [v0.1.0 — OS Resource, Disk-I/O & Orphan-Process Supervisor CLI for Local AI Coding Agents](https://github.com/JehadurRE/agent-guard/releases/tag/v0.1.0) in [JehadurRE/agent-guard](https://github.com/JehadurRE/agent-guard)
+10. 🚀 Published release [v0.6.0 — Native Zero-Chromium PNG Export, --watch, install.sh/GHCR & 1.77 ms big221](https://github.com/JehadurRE/rattle-mermaid/releases/tag/v0.6.0) in [JehadurRE/rattle-mermaid](https://github.com/JehadurRE/rattle-mermaid)
 <!--END_SECTION:activity-->
 
 </details>
