@@ -45,11 +45,11 @@ TypeScript · JavaScript · Rust · Rattle · Python · Dart / Flutter · Kotlin
 ### Latest writing
 
 <!-- BLOG-POST-LIST:START -->
+- [Three diagram compilers in 100% Rattle: what I learned building rattle-mermaid, rattle-plantuml and rattle-erd](https://dev.to/jehadurre/three-diagram-compilers-in-100-rattle-what-i-learned-building-rattle-mermaid-rattle-plantuml-and-36l9)
+- [Fixing Bengali reph placement in bijoy2unicode, and the O&lpar;n &rpar; slowdown hiding behind it](https://dev.to/jehadurre/fixing-bengali-reph-placement-in-bijoy2unicode-and-the-on2-slowdown-hiding-behind-it-3onh)
 - [rattle-erd v0.1.0: SQL, DBML and Prisma schemas to crow&#39;s-foot ER diagrams without Graphviz, Node or Chromium](https://dev.to/jehadurre/rattle-erd-v010-sql-dbml-and-prisma-schemas-to-crows-foot-er-diagrams-without-graphviz-node-4emj)
 - [rattle-plantuml v0.1.0: PlantUML sequence diagrams to SVG in 650 KB — no Java, no Graphviz](https://dev.to/jehadurre/rattle-plantuml-v010-plantuml-sequence-diagrams-to-svg-in-650-kb-no-java-no-graphviz-2kal)
 - [I replaced Chromium with a 1.64 MB proved binary: rattle-mermaid v0.4.0 renders 20 Mermaid diagram types in 0.38 ms](https://dev.to/jehadurre/i-replaced-chromium-with-a-164-mb-proved-binary-rattle-mermaid-v040-renders-20-mermaid-diagram-3f70)
-- [rattle-mermaid v0.3.0: 10 Mermaid diagram types in one 994 KB Rattle binary](https://dev.to/jehadurre/rattle-mermaid-v030-10-mermaid-diagram-types-in-one-994-kb-rattle-binary-2go6)
-- [I rewrote Mermaid flowchart-to-SVG in 100% Rattle: 390 KB binary, 0.4 ms render &lpar;~3,100 faster than mermaid-cli&rpar;](https://dev.to/jehadurre/i-rewrote-mermaid-flowchart-to-svg-in-100-rattle-390-kb-binary-04-ms-render-3100x-faster-5513)
 <!-- BLOG-POST-LIST:END -->
 
 [More on dev.to →](https://dev.to/jehadurre)
