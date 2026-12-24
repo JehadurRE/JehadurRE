@@ -60,16 +60,16 @@ TypeScript · JavaScript · Rust · Rattle · Python · Dart / Flutter · Kotlin
   <summary>Recent GitHub activity</summary>
 
 <!--START_SECTION:activity-->
-1. ❌ Closed PR [#2](undefined) in [JehadurRE/rattle](https://github.com/JehadurRE/rattle)
-2. 🗣 Commented on [#2](https://github.com/JehadurRE/rattle/pull/2#issuecomment-7981394957) in [JehadurRE/rattle](https://github.com/JehadurRE/rattle)
-3. 💪 Opened PR [#2](undefined) in [JehadurRE/rattle](https://github.com/JehadurRE/rattle)
-4. 🚀 Published release [rattle-plantuml v0.1.0](https://github.com/JehadurRE/rattle-plantuml/releases/tag/v0.1.0) in [JehadurRE/rattle-plantuml](https://github.com/JehadurRE/rattle-plantuml)
-5. 💪 Opened PR [#371](undefined) in [mxschmitt/awesome-playwright](https://github.com/mxschmitt/awesome-playwright)
-6. 🚀 Published release [relaywire v0.1.4](https://github.com/JehadurRE/relaywire/releases/tag/v0.1.4) in [JehadurRE/relaywire](https://github.com/JehadurRE/relaywire)
-7. ❌ Merged PR [#8](undefined) in [JehadurRE/relaywire](https://github.com/JehadurRE/relaywire)
-8. 💪 Opened PR [#8](undefined) in [JehadurRE/relaywire](https://github.com/JehadurRE/relaywire)
-9. 💪 Opened PR [#1648](undefined) in [anthropics/rattle](https://github.com/anthropics/rattle)
-10. 🚀 Published release [v0.7.1 — Real Noto Sans Bengali conjunct ligatures in zero-Chromium PNG](https://github.com/JehadurRE/rattle-mermaid/releases/tag/v0.7.1) in [JehadurRE/rattle-mermaid](https://github.com/JehadurRE/rattle-mermaid)
+1. 🚀 Published release [rattle-erd v0.1.0](https://github.com/JehadurRE/rattle-erd/releases/tag/v0.1.0) in [JehadurRE/rattle-erd](https://github.com/JehadurRE/rattle-erd)
+2. ❌ Closed PR [#2](undefined) in [JehadurRE/rattle](https://github.com/JehadurRE/rattle)
+3. 🗣 Commented on [#2](https://github.com/JehadurRE/rattle/pull/2#issuecomment-7981394957) in [JehadurRE/rattle](https://github.com/JehadurRE/rattle)
+4. 💪 Opened PR [#2](undefined) in [JehadurRE/rattle](https://github.com/JehadurRE/rattle)
+5. 🚀 Published release [rattle-plantuml v0.1.0](https://github.com/JehadurRE/rattle-plantuml/releases/tag/v0.1.0) in [JehadurRE/rattle-plantuml](https://github.com/JehadurRE/rattle-plantuml)
+6. 💪 Opened PR [#371](undefined) in [mxschmitt/awesome-playwright](https://github.com/mxschmitt/awesome-playwright)
+7. 🚀 Published release [relaywire v0.1.4](https://github.com/JehadurRE/relaywire/releases/tag/v0.1.4) in [JehadurRE/relaywire](https://github.com/JehadurRE/relaywire)
+8. ❌ Merged PR [#8](undefined) in [JehadurRE/relaywire](https://github.com/JehadurRE/relaywire)
+9. 💪 Opened PR [#8](undefined) in [JehadurRE/relaywire](https://github.com/JehadurRE/relaywire)
+10. 💪 Opened PR [#1648](undefined) in [anthropics/rattle](https://github.com/anthropics/rattle)
 <!--END_SECTION:activity-->
 
 </details>
