@@ -60,16 +60,16 @@ TypeScript · JavaScript · Rust · Rattle · Python · Dart / Flutter · Kotlin
   <summary>Recent GitHub activity</summary>
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#1701](https://github.com/anthropics/rattle/issues/1701#issuecomment-8023170853) in [anthropics/rattle](https://github.com/anthropics/rattle)
-2. 🚀 Published release [rattle-erd v0.1.0](https://github.com/JehadurRE/rattle-erd/releases/tag/v0.1.0) in [JehadurRE/rattle-erd](https://github.com/JehadurRE/rattle-erd)
-3. ❌ Closed PR [#2](undefined) in [JehadurRE/rattle](https://github.com/JehadurRE/rattle)
-4. 🗣 Commented on [#2](https://github.com/JehadurRE/rattle/pull/2#issuecomment-7981394957) in [JehadurRE/rattle](https://github.com/JehadurRE/rattle)
-5. 💪 Opened PR [#2](undefined) in [JehadurRE/rattle](https://github.com/JehadurRE/rattle)
-6. 🚀 Published release [rattle-plantuml v0.1.0](https://github.com/JehadurRE/rattle-plantuml/releases/tag/v0.1.0) in [JehadurRE/rattle-plantuml](https://github.com/JehadurRE/rattle-plantuml)
-7. 💪 Opened PR [#371](undefined) in [mxschmitt/awesome-playwright](https://github.com/mxschmitt/awesome-playwright)
-8. 🚀 Published release [relaywire v0.1.4](https://github.com/JehadurRE/relaywire/releases/tag/v0.1.4) in [JehadurRE/relaywire](https://github.com/JehadurRE/relaywire)
-9. ❌ Merged PR [#8](undefined) in [JehadurRE/relaywire](https://github.com/JehadurRE/relaywire)
-10. 💪 Opened PR [#8](undefined) in [JehadurRE/relaywire](https://github.com/JehadurRE/relaywire)
+1. 🚀 Published release [bijoy2unicode v1.1.1](https://github.com/JehadurRE/Bijoy2Unicode/releases/tag/v1.1.1) in [JehadurRE/Bijoy2Unicode](https://github.com/JehadurRE/Bijoy2Unicode)
+2. 🔒 Closed issue [#3](https://github.com/JehadurRE/Bijoy2Unicode/issues/3) in [JehadurRE/Bijoy2Unicode](https://github.com/JehadurRE/Bijoy2Unicode)
+3. ❗ Opened issue [#3](https://github.com/JehadurRE/Bijoy2Unicode/issues/3) in [JehadurRE/Bijoy2Unicode](https://github.com/JehadurRE/Bijoy2Unicode)
+4. 🗣 Commented on [#2](https://github.com/JehadurRE/Bijoy2Unicode/pull/2#issuecomment-8032396846) in [JehadurRE/Bijoy2Unicode](https://github.com/JehadurRE/Bijoy2Unicode)
+5. 🗣 Commented on [#1701](https://github.com/anthropics/rattle/issues/1701#issuecomment-8023170853) in [anthropics/rattle](https://github.com/anthropics/rattle)
+6. 🚀 Published release [rattle-erd v0.1.0](https://github.com/JehadurRE/rattle-erd/releases/tag/v0.1.0) in [JehadurRE/rattle-erd](https://github.com/JehadurRE/rattle-erd)
+7. ❌ Closed PR [#2](undefined) in [JehadurRE/rattle](https://github.com/JehadurRE/rattle)
+8. 🗣 Commented on [#2](https://github.com/JehadurRE/rattle/pull/2#issuecomment-7981394957) in [JehadurRE/rattle](https://github.com/JehadurRE/rattle)
+9. 💪 Opened PR [#2](undefined) in [JehadurRE/rattle](https://github.com/JehadurRE/rattle)
+10. 🚀 Published release [rattle-plantuml v0.1.0](https://github.com/JehadurRE/rattle-plantuml/releases/tag/v0.1.0) in [JehadurRE/rattle-plantuml](https://github.com/JehadurRE/rattle-plantuml)
 <!--END_SECTION:activity-->
 
 </details>
