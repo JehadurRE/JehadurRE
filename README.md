@@ -60,16 +60,16 @@ TypeScript · JavaScript · Rust · Rattle · Python · Dart / Flutter · Kotlin
   <summary>Recent GitHub activity</summary>
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#3](undefined) in [JehadurRE/syloti-nagri-bangla-translator](https://github.com/JehadurRE/syloti-nagri-bangla-translator)
-2. 💪 Opened PR [#8](undefined) in [JehadurRE/rolltape](https://github.com/JehadurRE/rolltape)
-3. ❌ Merged PR [#10](undefined) in [JehadurRE/relaywire](https://github.com/JehadurRE/relaywire)
-4. 💪 Opened PR [#10](undefined) in [JehadurRE/relaywire](https://github.com/JehadurRE/relaywire)
-5. 🚀 Published release [TTBMS v0.0.8-snapshot.143 (Build 143)](https://github.com/JehadurRE/ttbms-releases/releases/tag/v0.0.8-snapshot.143) in [JehadurRE/ttbms-releases](https://github.com/JehadurRE/ttbms-releases)
-6. 🚀 Published release [TTBMS v0.0.8-snapshot.142 (Build 142)](https://github.com/JehadurRE/ttbms-releases/releases/tag/v0.0.8-snapshot.142) in [JehadurRE/ttbms-releases](https://github.com/JehadurRE/ttbms-releases)
-7. 🚀 Published release [TTBMS v0.0.8-snapshot.141 (Build 141)](https://github.com/JehadurRE/ttbms-releases/releases/tag/v0.0.8-snapshot.141) in [JehadurRE/ttbms-releases](https://github.com/JehadurRE/ttbms-releases)
-8. 💪 Opened PR [#208](undefined) in [cfigueiroa/guizo](https://github.com/cfigueiroa/guizo)
-9. ❌ Merged PR [#12336](undefined) in [TensorBlock/awesome-mcp-servers](https://github.com/TensorBlock/awesome-mcp-servers)
-10. 🚀 Published release [rattle-blockdiag v0.1.0](https://github.com/JehadurRE/rattle-blockdiag/releases/tag/v0.1.0) in [JehadurRE/rattle-blockdiag](https://github.com/JehadurRE/rattle-blockdiag)
+1. 💪 Opened PR [#10](undefined) in [JehadurRE/rolltape](https://github.com/JehadurRE/rolltape)
+2. 🚀 Published release [TTBMS v0.0.8-snapshot.145 (Build 145)](https://github.com/JehadurRE/ttbms-releases/releases/tag/v0.0.8-snapshot.145) in [JehadurRE/ttbms-releases](https://github.com/JehadurRE/ttbms-releases)
+3. ❌ Merged PR [#9](undefined) in [JehadurRE/rolltape](https://github.com/JehadurRE/rolltape)
+4. 💪 Opened PR [#9](undefined) in [JehadurRE/rolltape](https://github.com/JehadurRE/rolltape)
+5. 🚀 Published release [TTBMS v0.0.8-snapshot.144 (Build 144)](https://github.com/JehadurRE/ttbms-releases/releases/tag/v0.0.8-snapshot.144) in [JehadurRE/ttbms-releases](https://github.com/JehadurRE/ttbms-releases)
+6. 🚀 Published release [rolltape v0.3.0](https://github.com/JehadurRE/rolltape/releases/tag/v0.3.0) in [JehadurRE/rolltape](https://github.com/JehadurRE/rolltape)
+7. ❌ Merged PR [#4](undefined) in [JehadurRE/Bijoy2Unicode](https://github.com/JehadurRE/Bijoy2Unicode)
+8. ❌ Merged PR [#1](undefined) in [JehadurRE/banglafix](https://github.com/JehadurRE/banglafix)
+9. 💪 Opened PR [#4](undefined) in [JehadurRE/Bijoy2Unicode](https://github.com/JehadurRE/Bijoy2Unicode)
+10. ❌ Merged PR [#11](undefined) in [JehadurRE/relaywire](https://github.com/JehadurRE/relaywire)
 <!--END_SECTION:activity-->
 
 </details>
