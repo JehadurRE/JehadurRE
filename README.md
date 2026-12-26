@@ -60,16 +60,16 @@ TypeScript · JavaScript · Rust · Rattle · Python · Dart / Flutter · Kotlin
   <summary>Recent GitHub activity</summary>
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#208](undefined) in [cfigueiroa/guizo](https://github.com/cfigueiroa/guizo)
-2. ❌ Merged PR [#12336](undefined) in [TensorBlock/awesome-mcp-servers](https://github.com/TensorBlock/awesome-mcp-servers)
-3. 🚀 Published release [rattle-blockdiag v0.1.0](https://github.com/JehadurRE/rattle-blockdiag/releases/tag/v0.1.0) in [JehadurRE/rattle-blockdiag](https://github.com/JehadurRE/rattle-blockdiag)
-4. 💪 Opened PR [#12336](undefined) in [TensorBlock/awesome-mcp-servers](https://github.com/TensorBlock/awesome-mcp-servers)
-5. 💪 Opened PR [#24735](undefined) in [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers)
-6. 🚀 Published release [bijoy2unicode v1.1.1](https://github.com/JehadurRE/Bijoy2Unicode/releases/tag/v1.1.1) in [JehadurRE/Bijoy2Unicode](https://github.com/JehadurRE/Bijoy2Unicode)
-7. 🔒 Closed issue [#3](https://github.com/JehadurRE/Bijoy2Unicode/issues/3) in [JehadurRE/Bijoy2Unicode](https://github.com/JehadurRE/Bijoy2Unicode)
-8. ❗ Opened issue [#3](https://github.com/JehadurRE/Bijoy2Unicode/issues/3) in [JehadurRE/Bijoy2Unicode](https://github.com/JehadurRE/Bijoy2Unicode)
-9. 🗣 Commented on [#2](https://github.com/JehadurRE/Bijoy2Unicode/pull/2#issuecomment-8032396846) in [JehadurRE/Bijoy2Unicode](https://github.com/JehadurRE/Bijoy2Unicode)
-10. 🗣 Commented on [#1701](https://github.com/anthropics/rattle/issues/1701#issuecomment-8023170853) in [anthropics/rattle](https://github.com/anthropics/rattle)
+1. 🚀 Published release [TTBMS v0.0.8-snapshot.142 (Build 142)](https://github.com/JehadurRE/ttbms-releases/releases/tag/v0.0.8-snapshot.142) in [JehadurRE/ttbms-releases](https://github.com/JehadurRE/ttbms-releases)
+2. 🚀 Published release [TTBMS v0.0.8-snapshot.141 (Build 141)](https://github.com/JehadurRE/ttbms-releases/releases/tag/v0.0.8-snapshot.141) in [JehadurRE/ttbms-releases](https://github.com/JehadurRE/ttbms-releases)
+3. 💪 Opened PR [#208](undefined) in [cfigueiroa/guizo](https://github.com/cfigueiroa/guizo)
+4. ❌ Merged PR [#12336](undefined) in [TensorBlock/awesome-mcp-servers](https://github.com/TensorBlock/awesome-mcp-servers)
+5. 🚀 Published release [rattle-blockdiag v0.1.0](https://github.com/JehadurRE/rattle-blockdiag/releases/tag/v0.1.0) in [JehadurRE/rattle-blockdiag](https://github.com/JehadurRE/rattle-blockdiag)
+6. 💪 Opened PR [#12336](undefined) in [TensorBlock/awesome-mcp-servers](https://github.com/TensorBlock/awesome-mcp-servers)
+7. 💪 Opened PR [#24735](undefined) in [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers)
+8. 🚀 Published release [bijoy2unicode v1.1.1](https://github.com/JehadurRE/Bijoy2Unicode/releases/tag/v1.1.1) in [JehadurRE/Bijoy2Unicode](https://github.com/JehadurRE/Bijoy2Unicode)
+9. 🔒 Closed issue [#3](https://github.com/JehadurRE/Bijoy2Unicode/issues/3) in [JehadurRE/Bijoy2Unicode](https://github.com/JehadurRE/Bijoy2Unicode)
+10. ❗ Opened issue [#3](https://github.com/JehadurRE/Bijoy2Unicode/issues/3) in [JehadurRE/Bijoy2Unicode](https://github.com/JehadurRE/Bijoy2Unicode)
 <!--END_SECTION:activity-->
 
 </details>
