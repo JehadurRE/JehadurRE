@@ -60,16 +60,16 @@ TypeScript · JavaScript · Rust · Rattle · Python · Dart / Flutter · Kotlin
   <summary>Recent GitHub activity</summary>
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [TTBMS v0.0.8-snapshot.151 (Build 151)](https://github.com/JehadurRE/ttbms-releases/releases/tag/v0.0.8-snapshot.151) in [JehadurRE/ttbms-releases](https://github.com/JehadurRE/ttbms-releases)
-2. 🚀 Published release [rolltape v0.6.2](https://github.com/JehadurRE/rolltape/releases/tag/v0.6.2) in [JehadurRE/rolltape](https://github.com/JehadurRE/rolltape)
-3. 🚀 Published release [TTBMS v0.0.8-snapshot.150 (Build 150)](https://github.com/JehadurRE/ttbms-releases/releases/tag/v0.0.8-snapshot.150) in [JehadurRE/ttbms-releases](https://github.com/JehadurRE/ttbms-releases)
-4. ❌ Merged PR [#16](undefined) in [JehadurRE/rolltape](https://github.com/JehadurRE/rolltape)
-5. 💪 Opened PR [#16](undefined) in [JehadurRE/rolltape](https://github.com/JehadurRE/rolltape)
-6. 🚀 Published release [go_router_back_handler v1.3.0](https://github.com/JehadurRE/go_router_back_handler/releases/tag/v1.3.0) in [JehadurRE/go_router_back_handler](https://github.com/JehadurRE/go_router_back_handler)
-7. ❌ Merged PR [#6](undefined) in [JehadurRE/go_router_back_handler](https://github.com/JehadurRE/go_router_back_handler)
-8. 🚀 Published release [rolltape v0.6.1](https://github.com/JehadurRE/rolltape/releases/tag/v0.6.1) in [JehadurRE/rolltape](https://github.com/JehadurRE/rolltape)
-9. 💪 Opened PR [#6](undefined) in [JehadurRE/go_router_back_handler](https://github.com/JehadurRE/go_router_back_handler)
-10. ❌ Merged PR [#15](undefined) in [JehadurRE/rolltape](https://github.com/JehadurRE/rolltape)
+1. 🗣 Commented on [#1802](https://github.com/anthropics/rattle/issues/1802#issuecomment-8141269845) in [anthropics/rattle](https://github.com/anthropics/rattle)
+2. 💪 Opened PR [#17](undefined) in [JehadurRE/rolltape](https://github.com/JehadurRE/rolltape)
+3. 🚀 Published release [TTBMS v0.0.8-snapshot.151 (Build 151)](https://github.com/JehadurRE/ttbms-releases/releases/tag/v0.0.8-snapshot.151) in [JehadurRE/ttbms-releases](https://github.com/JehadurRE/ttbms-releases)
+4. 🚀 Published release [rolltape v0.6.2](https://github.com/JehadurRE/rolltape/releases/tag/v0.6.2) in [JehadurRE/rolltape](https://github.com/JehadurRE/rolltape)
+5. 🚀 Published release [TTBMS v0.0.8-snapshot.150 (Build 150)](https://github.com/JehadurRE/ttbms-releases/releases/tag/v0.0.8-snapshot.150) in [JehadurRE/ttbms-releases](https://github.com/JehadurRE/ttbms-releases)
+6. ❌ Merged PR [#16](undefined) in [JehadurRE/rolltape](https://github.com/JehadurRE/rolltape)
+7. 💪 Opened PR [#16](undefined) in [JehadurRE/rolltape](https://github.com/JehadurRE/rolltape)
+8. 🚀 Published release [go_router_back_handler v1.3.0](https://github.com/JehadurRE/go_router_back_handler/releases/tag/v1.3.0) in [JehadurRE/go_router_back_handler](https://github.com/JehadurRE/go_router_back_handler)
+9. ❌ Merged PR [#6](undefined) in [JehadurRE/go_router_back_handler](https://github.com/JehadurRE/go_router_back_handler)
+10. 🚀 Published release [rolltape v0.6.1](https://github.com/JehadurRE/rolltape/releases/tag/v0.6.1) in [JehadurRE/rolltape](https://github.com/JehadurRE/rolltape)
 <!--END_SECTION:activity-->
 
 </details>
