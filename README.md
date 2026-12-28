@@ -45,11 +45,11 @@ TypeScript · JavaScript · Rust · Rattle · Python · Dart / Flutter · Kotlin
 ### Latest writing
 
 <!-- BLOG-POST-LIST:START -->
+- [Back handling in GoRouter was an Android-only hack in my package. v1.3.0 fixes that on all six Flutter platforms](https://dev.to/jehadurre/back-handling-in-gorouter-was-an-android-only-hack-in-my-package-v130-fixes-that-on-all-six-3dp5)
 - [Demo videos as code: what I learned shipping rolltape v0.3.1 to v0.6.0](https://dev.to/jehadurre/demo-videos-as-code-what-i-learned-shipping-rolltape-v031-to-v060-10cb)
 - [rattle-blockdiag v0.1.0: blockdiag diagrams to SVG in a 667 KB static binary, no Python or Pillow](https://dev.to/jehadurre/rattle-blockdiag-v010-blockdiag-diagrams-to-svg-in-a-667-kb-static-binary-no-python-or-pillow-4975)
 - [Three diagram compilers in 100% Rattle: what I learned building rattle-mermaid, rattle-plantuml and rattle-erd](https://dev.to/jehadurre/three-diagram-compilers-in-100-rattle-what-i-learned-building-rattle-mermaid-rattle-plantuml-and-36l9)
 - [Fixing Bengali reph placement in bijoy2unicode, and the O&lpar;n &rpar; slowdown hiding behind it](https://dev.to/jehadurre/fixing-bengali-reph-placement-in-bijoy2unicode-and-the-on2-slowdown-hiding-behind-it-3onh)
-- [rattle-erd v0.1.0: SQL, DBML and Prisma schemas to crow&#39;s-foot ER diagrams without Graphviz, Node or Chromium](https://dev.to/jehadurre/rattle-erd-v010-sql-dbml-and-prisma-schemas-to-crows-foot-er-diagrams-without-graphviz-node-4emj)
 <!-- BLOG-POST-LIST:END -->
 
 [More on dev.to →](https://dev.to/jehadurre)
