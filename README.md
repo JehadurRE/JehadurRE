@@ -60,16 +60,16 @@ TypeScript · JavaScript · Rust · Rattle · Python · Dart / Flutter · Kotlin
   <summary>Recent GitHub activity</summary>
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#229](undefined) in [JehadurRE/portfolio.jehadurre.me](https://github.com/JehadurRE/portfolio.jehadurre.me)
-2. 🚀 Published release [TTBMS v0.0.8-snapshot.155 (Build 155)](https://github.com/JehadurRE/ttbms-releases/releases/tag/v0.0.8-snapshot.155) in [JehadurRE/ttbms-releases](https://github.com/JehadurRE/ttbms-releases)
-3. 🚀 Published release [TTBMS v0.0.8-snapshot.154 (Build 154)](https://github.com/JehadurRE/ttbms-releases/releases/tag/v0.0.8-snapshot.154) in [JehadurRE/ttbms-releases](https://github.com/JehadurRE/ttbms-releases)
-4. 🗣 Commented on [#18](https://github.com/JehadurRE/rolltape/issues/18#issuecomment-8183931079) in [JehadurRE/rolltape](https://github.com/JehadurRE/rolltape)
-5. 🚀 Published release [rolltape v0.7.0](https://github.com/JehadurRE/rolltape/releases/tag/v0.7.0) in [JehadurRE/rolltape](https://github.com/JehadurRE/rolltape)
-6. 🚀 Published release [TTBMS v0.0.8-snapshot.153 (Build 153)](https://github.com/JehadurRE/ttbms-releases/releases/tag/v0.0.8-snapshot.153) in [JehadurRE/ttbms-releases](https://github.com/JehadurRE/ttbms-releases)
-7. ❌ Merged PR [#19](undefined) in [JehadurRE/rolltape](https://github.com/JehadurRE/rolltape)
-8. 🔒 Closed issue [#18](https://github.com/JehadurRE/rolltape/issues/18) in [JehadurRE/rolltape](https://github.com/JehadurRE/rolltape)
-9. ❌ Merged PR [#17](undefined) in [JehadurRE/rolltape](https://github.com/JehadurRE/rolltape)
-10. ❌ Merged PR [#4](undefined) in [JehadurRE/banglafix](https://github.com/JehadurRE/banglafix)
+1. 💪 Opened PR [#2](undefined) in [JehadurRE/jehadurre.me](https://github.com/JehadurRE/jehadurre.me)
+2. 💪 Opened PR [#229](undefined) in [JehadurRE/portfolio.jehadurre.me](https://github.com/JehadurRE/portfolio.jehadurre.me)
+3. 🚀 Published release [TTBMS v0.0.8-snapshot.155 (Build 155)](https://github.com/JehadurRE/ttbms-releases/releases/tag/v0.0.8-snapshot.155) in [JehadurRE/ttbms-releases](https://github.com/JehadurRE/ttbms-releases)
+4. 🚀 Published release [TTBMS v0.0.8-snapshot.154 (Build 154)](https://github.com/JehadurRE/ttbms-releases/releases/tag/v0.0.8-snapshot.154) in [JehadurRE/ttbms-releases](https://github.com/JehadurRE/ttbms-releases)
+5. 🗣 Commented on [#18](https://github.com/JehadurRE/rolltape/issues/18#issuecomment-8183931079) in [JehadurRE/rolltape](https://github.com/JehadurRE/rolltape)
+6. 🚀 Published release [rolltape v0.7.0](https://github.com/JehadurRE/rolltape/releases/tag/v0.7.0) in [JehadurRE/rolltape](https://github.com/JehadurRE/rolltape)
+7. 🚀 Published release [TTBMS v0.0.8-snapshot.153 (Build 153)](https://github.com/JehadurRE/ttbms-releases/releases/tag/v0.0.8-snapshot.153) in [JehadurRE/ttbms-releases](https://github.com/JehadurRE/ttbms-releases)
+8. ❌ Merged PR [#19](undefined) in [JehadurRE/rolltape](https://github.com/JehadurRE/rolltape)
+9. 🔒 Closed issue [#18](https://github.com/JehadurRE/rolltape/issues/18) in [JehadurRE/rolltape](https://github.com/JehadurRE/rolltape)
+10. ❌ Merged PR [#17](undefined) in [JehadurRE/rolltape](https://github.com/JehadurRE/rolltape)
 <!--END_SECTION:activity-->
 
 </details>
