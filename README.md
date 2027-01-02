@@ -60,16 +60,16 @@ TypeScript · JavaScript · Rust · Rattle · Python · Dart / Flutter · Kotlin
   <summary>Recent GitHub activity</summary>
 
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#20](https://github.com/JehadurRE/rolltape/issues/20) in [JehadurRE/rolltape](https://github.com/JehadurRE/rolltape)
-2. ❗ Opened issue [#7](https://github.com/JehadurRE/go_router_back_handler/issues/7) in [JehadurRE/go_router_back_handler](https://github.com/JehadurRE/go_router_back_handler)
-3. ❗ Opened issue [#1](https://github.com/JehadurRE/agent-guard/issues/1) in [JehadurRE/agent-guard](https://github.com/JehadurRE/agent-guard)
-4. 💪 Opened PR [#2](undefined) in [JehadurRE/jehadurre.me](https://github.com/JehadurRE/jehadurre.me)
-5. 💪 Opened PR [#229](undefined) in [JehadurRE/portfolio.jehadurre.me](https://github.com/JehadurRE/portfolio.jehadurre.me)
-6. 🚀 Published release [TTBMS v0.0.8-snapshot.155 (Build 155)](https://github.com/JehadurRE/ttbms-releases/releases/tag/v0.0.8-snapshot.155) in [JehadurRE/ttbms-releases](https://github.com/JehadurRE/ttbms-releases)
-7. 🚀 Published release [TTBMS v0.0.8-snapshot.154 (Build 154)](https://github.com/JehadurRE/ttbms-releases/releases/tag/v0.0.8-snapshot.154) in [JehadurRE/ttbms-releases](https://github.com/JehadurRE/ttbms-releases)
-8. 🗣 Commented on [#18](https://github.com/JehadurRE/rolltape/issues/18#issuecomment-8183931079) in [JehadurRE/rolltape](https://github.com/JehadurRE/rolltape)
-9. 🚀 Published release [rolltape v0.7.0](https://github.com/JehadurRE/rolltape/releases/tag/v0.7.0) in [JehadurRE/rolltape](https://github.com/JehadurRE/rolltape)
-10. 🚀 Published release [TTBMS v0.0.8-snapshot.153 (Build 153)](https://github.com/JehadurRE/ttbms-releases/releases/tag/v0.0.8-snapshot.153) in [JehadurRE/ttbms-releases](https://github.com/JehadurRE/ttbms-releases)
+1. 🔒 Closed issue [#1](https://github.com/JehadurRE/agent-guard/issues/1) in [JehadurRE/agent-guard](https://github.com/JehadurRE/agent-guard)
+2. ❌ Merged PR [#2](undefined) in [JehadurRE/agent-guard](https://github.com/JehadurRE/agent-guard)
+3. ❌ Merged PR [#21](undefined) in [JehadurRE/rolltape](https://github.com/JehadurRE/rolltape)
+4. 🔒 Closed issue [#20](https://github.com/JehadurRE/rolltape/issues/20) in [JehadurRE/rolltape](https://github.com/JehadurRE/rolltape)
+5. 💪 Opened PR [#21](undefined) in [JehadurRE/rolltape](https://github.com/JehadurRE/rolltape)
+6. 💪 Opened PR [#2](undefined) in [JehadurRE/agent-guard](https://github.com/JehadurRE/agent-guard)
+7. ❌ Merged PR [#8](undefined) in [JehadurRE/go_router_back_handler](https://github.com/JehadurRE/go_router_back_handler)
+8. 🔒 Closed issue [#7](https://github.com/JehadurRE/go_router_back_handler/issues/7) in [JehadurRE/go_router_back_handler](https://github.com/JehadurRE/go_router_back_handler)
+9. 💪 Opened PR [#8](undefined) in [JehadurRE/go_router_back_handler](https://github.com/JehadurRE/go_router_back_handler)
+10. ❗ Opened issue [#20](https://github.com/JehadurRE/rolltape/issues/20) in [JehadurRE/rolltape](https://github.com/JehadurRE/rolltape)
 <!--END_SECTION:activity-->
 
 </details>
